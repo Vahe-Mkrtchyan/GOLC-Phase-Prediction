@@ -1,0 +1,6 @@
+Model,Val Accuracy,Val Acc Std,Val F1 Macro,Val F1 Std,Train Accuracy
+Decision Tree,0.668,0.09,0.556,0.121,0.851
+Logistic Regression,0.587,0.062,0.45,0.089,0.652
+Random Forest,0.731,0.103,0.549,0.162,0.876
+Gradient Boosting,0.752,0.077,0.626,0.128,0.982
+XGBoost,0.659,0.067,0.512,0.142,0.897

@@ -1,0 +1,9 @@
+Gradient Boosting — Cross Validation Results
+========================================
+n_estimators: 30
+learning_rate: 0.1
+max_depth: 3
+sample_weight: applied
+Val accuracy:  0.752 ± 0.077
+Val F1 macro:  0.626 ± 0.128
+Train accuracy:0.982 ± 0.006

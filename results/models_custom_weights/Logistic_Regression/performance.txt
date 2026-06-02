@@ -1,0 +1,9 @@
+Logistic Regression — Custom Weights
+========================================
+isotropic weight: 4.0
+biphasic weight:  3.5
+nematic weight:   0.5
+
+Val accuracy:  0.494 ± 0.075
+Val F1 macro:  0.398 ± 0.070
+Train accuracy:0.608 ± 0.031

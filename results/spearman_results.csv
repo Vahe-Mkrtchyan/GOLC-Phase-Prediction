@@ -1,0 +1,4 @@
+Variable 1,Variable 2,Spearman r,p-value,Significant
+lateral_size_um,min_concentration_lc,-0.321,0.0008,YES
+aspect_ratio,min_concentration_lc,-0.372,0.0001,YES
+concentration_mg_ml,phase_numeric,0.554,0.0,YES

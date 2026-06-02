@@ -1,0 +1,5 @@
+Model,Std Val Accuracy,Custom Val Accuracy,Std Val F1,Custom Val F1,Std Train Accuracy,Custom Train Accuracy
+Decision Tree,0.668,0.625,0.556,0.554,0.851,0.787
+Logistic Regression,0.587,0.494,0.45,0.398,0.652,0.608
+Random Forest,0.731,0.515,0.549,0.438,0.876,0.742
+Gradient Boosting,0.752,0.721,0.626,0.6,0.982,0.959

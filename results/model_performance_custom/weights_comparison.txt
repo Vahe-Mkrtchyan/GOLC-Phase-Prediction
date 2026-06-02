@@ -1,0 +1,18 @@
+======================================================================
+STANDARD vs CUSTOM WEIGHTS COMPARISON
+======================================================================
+
+Standard weights:  isotropic=2.310, biphasic=2.021, nematic=0.483
+Custom weights:    isotropic=4.000, biphasic=3.500, nematic=0.500
+
+----------------------------------------------------------------------
+Model                      Std Acc  Cus Acc   Std F1   Cus F1
+----------------------------------------------------------------------
+Decision Tree                0.668    0.625    0.556    0.554
+Logistic Regression          0.587    0.494    0.450    0.398
+Random Forest                0.731    0.515    0.549    0.438
+Gradient Boosting            0.752    0.721    0.626    0.600
+----------------------------------------------------------------------
+
+CONCLUSION: Standard balanced weights outperform custom weights
+for all 4 models. Standard weights selected as final configuration.

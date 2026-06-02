@@ -1,0 +1,5 @@
+Logistic Regression — Cross Validation Results
+========================================
+Val accuracy:  0.587 ± 0.062
+Val F1 macro:  0.450 ± 0.089
+Train accuracy:0.652 ± 0.019

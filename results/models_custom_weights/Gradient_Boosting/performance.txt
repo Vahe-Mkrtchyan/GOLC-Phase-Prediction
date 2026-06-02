@@ -1,0 +1,9 @@
+Gradient Boosting — Custom Weights
+========================================
+isotropic weight: 4.0
+biphasic weight:  3.5
+nematic weight:   0.5
+
+Val accuracy:  0.721 ± 0.093
+Val F1 macro:  0.600 ± 0.131
+Train accuracy:0.959 ± 0.020

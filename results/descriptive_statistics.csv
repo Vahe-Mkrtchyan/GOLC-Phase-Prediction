@@ -1,0 +1,6 @@
+,lateral_size_um,thickness_nm,aspect_ratio,concentration_mg_ml,min_concentration_lc
+mean,14.179,1.251,10633.755,4.542,1.639
+median,3.015,1.0,3200.0,4.525,1.0
+std,24.383,1.346,14454.502,4.449,2.539
+min,0.2,0.8,247.0,0.1,0.1
+max,100.0,6.7,45679.0,20.0,12.0

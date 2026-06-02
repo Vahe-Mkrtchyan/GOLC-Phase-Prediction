@@ -1,0 +1,6 @@
+Model,Test Accuracy,Test F1 Macro,Test F1 Weighted,F1 Isotropic,F1 Biphasic,F1 Nematic
+Decision Tree,0.778,0.783,0.783,0.8,0.75,0.8
+Logistic Regression,0.222,0.206,0.206,0.0,0.286,0.333
+Random Forest,0.444,0.397,0.397,0.0,0.333,0.857
+Gradient Boosting,0.889,0.886,0.886,0.8,0.857,1.0
+XGBoost,0.889,0.886,0.886,0.8,0.857,1.0

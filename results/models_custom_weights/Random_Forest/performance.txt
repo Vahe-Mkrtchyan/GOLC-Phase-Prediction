@@ -1,0 +1,9 @@
+Random Forest — Custom Weights
+========================================
+isotropic weight: 4.0
+biphasic weight:  3.5
+nematic weight:   0.5
+
+Val accuracy:  0.515 ± 0.128
+Val F1 macro:  0.438 ± 0.126
+Train accuracy:0.742 ± 0.043

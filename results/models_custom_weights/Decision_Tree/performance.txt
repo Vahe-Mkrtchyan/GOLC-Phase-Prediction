@@ -1,0 +1,9 @@
+Decision Tree — Custom Weights
+========================================
+isotropic weight: 4.0
+biphasic weight:  3.5
+nematic weight:   0.5
+
+Val accuracy:  0.625 ± 0.162
+Val F1 macro:  0.554 ± 0.175
+Train accuracy:0.787 ± 0.088

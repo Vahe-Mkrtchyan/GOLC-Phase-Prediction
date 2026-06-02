@@ -1,0 +1,6 @@
+Decision Tree Cross Validation Results
+========================================
+max_depth: 5
+Val accuracy: 0.668 ± 0.090
+Val F1 macro: 0.556 ± 0.121
+Train accuracy: 0.851 ± 0.089

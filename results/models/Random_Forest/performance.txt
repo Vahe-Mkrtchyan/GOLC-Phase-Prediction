@@ -1,0 +1,6 @@
+Random Forest — Cross Validation Results
+========================================
+n_estimators: 100
+Val accuracy:  0.731 ± 0.103
+Val F1 macro:  0.549 ± 0.162
+Train accuracy:0.876 ± 0.023

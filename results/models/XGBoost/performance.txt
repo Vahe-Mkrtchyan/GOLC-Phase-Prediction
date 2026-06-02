@@ -1,0 +1,9 @@
+XGBoost — Cross Validation Results
+========================================
+n_estimators: 30
+learning_rate: 0.1
+max_depth: 3
+sample_weight: applied
+Val accuracy:  0.659 ± 0.067
+Val F1 macro:  0.512 ± 0.142
+Train accuracy:0.897 ± 0.029
