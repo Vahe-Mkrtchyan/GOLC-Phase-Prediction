@@ -21,16 +21,16 @@ The dataset was compiled manually from 20 peer-reviewed papers spanning 2011–2
 
 ___
 
-## Setup & Installation
 
-### 1. Clone the repository
+
+###  Clone the repository
+
 ```bash
 git clone [https://github.com/Vahe-Mkrtchyan/GOLC-Phase-Prediction.git](https://github.com/Vahe-Mkrtchyan/GOLC-Phase-Prediction.git)
 cd go_lc_project
+```
 
-
-
-## Workflow Overview
+ ## Workflow Overview
 
 | Step | Notebook / Script | Description |
 | :---: | :--- | :--- |
